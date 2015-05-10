@@ -13,3 +13,5 @@ Oppilaan tulee ensin rekisteröityä (klikkaamalla 'Student sign up'). Tämän j
 ### Testaus
 
 Oppilaan sekä opettajan luominen testataan yksikkötesteillä. 
+
+![](https://github.com/eevahaap/taskchecker/blob/master/taskchecker_kaavio.pdf)
