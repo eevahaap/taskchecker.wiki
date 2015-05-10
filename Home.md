@@ -12,7 +12,7 @@ Oppilaan tulee ensin rekisteröityä (klikkaamalla 'Student sign up'). Tämän j
 
 ### Testaus
 
-Oppilaan sekä opettajan luominen testataan yksikkötesteillä. 
+Oppilaan sekä opettajan luominen testataan yksikkötesteillä (rspec). Nettisivun toimintaan liittyviä asioita ei testata.
 
 [UML-kaavio](https://github.com/eevahaap/taskchecker/blob/master/taskchecker_kaavio.pdf)
 
